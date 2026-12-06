@@ -1225,6 +1225,14 @@ vidazoo.com, 6a3384a48eca8f6ddad62520, RESELLER, b6ada874b4d7d0b2
 adwmg.com, 159512, RESELLER, c9688a22012618e7
 my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
 stroeer.com, 17379, RESELLER
+qntv.io, 72910907, RESELLER
+pubx.ai, 135799867273079, RESELLER
+datacygnal.io, 15361540, RESELLER
+shinka.io, 1000065, RESELLER
+thegermanemedia.com, 1057, RESELLER
+triplelift.com, 14928, RESELLER, 6c33edb13117fd86
+triplelift.com, 14928-EB, RESELLER, 6c33edb13117fd86
+sharethrough.com, 6058, RESELLER, 060d053dcf45cbf3
 unity.com, 144603523, DIRECT, 96cabb5fbdde37a7
 bluexad.ai, 1996418805747683328, RESELLER
 ignitemediatech.com, pub_11115, RESELLER
