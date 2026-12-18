@@ -4,6 +4,7 @@ inmobi.com, 427059d817b5495187c9fc8d8d94e603, DIRECT, 83e75a7ae333ca9d
 
 applovin.com, 39f7e222e047e9a121dd32f48bcf5b4d, DIRECT
 
+liftoff.ai, 6b0ed82b773d8c98a71179dd, DIRECT, c107d686becd2d77
 vungle.com,6b0ed82b773d8c98a71179dd,DIRECT,c107d686becd2d77
 33across.com,001Pg0000197KcKIAU,RESELLER,bbea06d9c4d2853c
 contextweb.com,562852,RESELLER,89ff185a4c4e857c
