@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Merry Pieces: Christmas Jigsaw</title>
 <meta name="description" content="Merry Pieces: Christmas Jigsaw is a holiday jigsaw puzzle game for Android by XL Mobile Studio.">
+<link rel="icon" href="img/icon.jpg">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#161616);--ink:light-dark(#1c1c1c,#ececec);--muted:light-dark(#5a5a5a,#b0b0b0);--line:light-dark(#d9d9d9,#3a3a3a);--link:light-dark(#a3161f,#ff9a94)}
 *{box-sizing:border-box}
@@ -19,27 +20,65 @@ li{margin-bottom:6px}
 a{color:var(--link)}
 .meta{color:var(--muted)}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted)}
+.hero{text-align:center}
+.hero img{width:128px;height:128px;border-radius:28px}
+.btn{display:inline-block;background:#a3161f;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:600}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:16px 0}
+.shots img{width:100%;height:auto;border-radius:10px}
+table{width:100%;border-collapse:collapse;margin:0 0 14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border:1px solid var(--line)}
 </style>
 </head>
 <body>
 <main>
+<header class="hero">
+<img src="img/icon.jpg" width="128" height="128" alt="Merry Pieces: Christmas Jigsaw app icon">
 <h1>Merry Pieces: Christmas Jigsaw</h1>
 <p class="meta">A holiday jigsaw puzzle game for Android, published by XL Mobile Studio.</p>
+<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.xl.christmasjigsaw">Get it on Google Play</a></p>
+<p><a href="privacy-policy.html">Privacy Policy</a> · <a href="terms-of-use.html">Terms of Use</a></p>
+</header>
 
-<p>Merry Pieces: Christmas Jigsaw lets you solve jigsaw puzzles of festive Christmas artwork, or turn your own pictures into puzzles.</p>
+<h2>About Merry Pieces: Christmas Jigsaw</h2>
+<p>Merry Pieces: Christmas Jigsaw is a relaxing jigsaw puzzle game with festive artwork: decorated trees, cozy fireplaces, snowy villages, Santa and friends. Pick a picture, choose how many pieces you want and drag the pieces from the tray until the picture is complete. There is no time limit.</p>
 
-<h2>Features</h2>
+<div class="shots">
+<img src="img/screenshot-1.jpg" width="540" height="810" alt="Solving a Christmas wreath puzzle with edge, picture and hint tools" loading="lazy">
+<img src="img/screenshot-2.jpg" width="540" height="810" alt="Daily puzzle calendar" loading="lazy">
+<img src="img/screenshot-3.jpg" width="540" height="810" alt="Choosing the number of puzzle pieces" loading="lazy">
+<img src="img/screenshot-4.jpg" width="540" height="810" alt="Puzzle collections in My Puzzles" loading="lazy">
+</div>
+
+<h2>What you can do</h2>
 <ul>
-<li>Christmas-themed jigsaw puzzles with a choice of difficulty</li>
-<li>Puzzles made from pictures you choose</li>
-<li>Achievements through Google Play Games</li>
+<li><strong>Solve Christmas puzzles</strong> from themed collections, starting at 36 pieces.</li>
+<li><strong>Play the daily puzzle</strong> from the calendar and earn bonus coins.</li>
+<li><strong>Make your own puzzles</strong> from pictures you choose on your device.</li>
+<li><strong>Get help when stuck</strong> with hints, the edge-piece tool and a preview of the full picture.</li>
+<li><strong>Continue later.</strong> Progress is saved automatically on your device.</li>
+<li><strong>Earn coins</strong> to unlock puzzles, collections and board colors.</li>
+<li><strong>Collect achievements</strong> with Google Play Games.</li>
+<li><strong>Save or share</strong> the pictures of puzzles you finish.</li>
 </ul>
+<p>The game is free with ads. An optional Pro subscription removes ads and unlocks more content. See the <a href="terms-of-use.html">Terms of Use</a>.</p>
 
-<h2>Google Play Games sign-in</h2>
-<p>The game uses Google Play Games only for achievements. The game works without it. See the <a href="privacy-policy.html">Privacy Policy</a> for details.</p>
+<h2>Why the app requests your data</h2>
+<p>You do not need to create an account to play.</p>
+<h3>Google account (Google Play Games)</h3>
+<p>The game connects to Google Play Games for one purpose: <strong>achievements</strong>. Google may sign you in automatically if you already use Play Games. When you are signed in, the achievements you earn are sent to Google and shown according to your Play Games profile settings. We do not record your Play Games name or player ID. The game works without signing in.</p>
+<h3>Other data and permissions</h3>
+<table>
+<tr><th>Data</th><th>Purpose</th></tr>
+<tr><td>Pictures you pick with the Android photo picker</td><td>To make your own puzzles. They are not sent to us.</td></tr>
+<tr><td>Usage events and crash reports (Firebase)</td><td>To understand how the game is played and fix crashes.</td></tr>
+<tr><td>Advertising ID and device information</td><td>To show and measure ads.</td></tr>
+<tr><td>Purchase status from Google Play</td><td>To provide Pro features.</td></tr>
+<tr><td>Notifications</td><td>For the daily reminder, only if you turn it on.</td></tr>
+</table>
+<p>Full details and your choices are in our <a href="privacy-policy.html">Privacy Policy</a>.</p>
 
 <h2>Contact</h2>
-<p><a href="mailto:xlmobilestudio@gmail.com">xlmobilestudio@gmail.com</a></p>
+<p>XL Mobile Studio<br><a href="mailto:xlmobilestudio@gmail.com">xlmobilestudio@gmail.com</a></p>
 
 <footer><a href="privacy-policy.html">Privacy Policy</a> · <a href="terms-of-use.html">Terms of Use</a></footer>
 </main>
